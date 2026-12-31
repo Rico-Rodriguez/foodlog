@@ -129,11 +129,11 @@ function renderWeekDay(i) {
     "<h3>" + w.day + " · " + w.sauce + "</h3>" +
     "<p class='muted'>" + w.note + "</p>" +
     "<ul class='items'>" +
-    "<li><span>Meal 1 (~49 g): Kirkland Organic Greek Yogurt, plain nonfat 300 g, Kirkland Organic Blueberries, frozen 150 g, Nature's Path Pumpkin Seed + Flax Granola 40 g, 2 Kirkland Eggs, large</span></li>" +
+    "<li><span>Meal 1 (~35 g): Kirkland Organic Greek Yogurt, plain nonfat 170 g, Kirkland Organic Blueberries, frozen 100 g, Nature's Path Pumpkin Seed + Flax Granola 40 g, 2 Kirkland Eggs, large</span></li>" +
     "<li><span>Meal 2 (~57 g): Cooked ground beef 93/7 (Costco tube) 180 g, cooked rice 200 g, frozen vegetables 150 g, " + sauceLower + " sauce 30 g</span></li>" +
     "<li><span>Meal 3 (~59 g): Cooked chicken breast 160 g, cooked rice 200 g, frozen vegetables 150 g, sauce 30 g</span></li>" +
     "<li><span>Shake (30 g): Any time.</span></li>" +
-    "<li><span>Snack (~28 g): Kirkland Organic Greek Yogurt, plain nonfat 200 g, Nature's Path Pumpkin Seed + Flax Granola 60 g, Kirkland Organic Blueberries, frozen 100 g. Day total ~2,600 cal, ~225 g protein.</span></li>" +
+    "<li><span>Snack (~31 g): Kirkland Organic Greek Yogurt, plain nonfat 200 g, Nature's Path Pumpkin Seed + Flax Granola 80 g, Kirkland Organic Blueberries, frozen 100 g. Day total ~2,570 cal, ~214 g protein.</span></li>" +
     "</ul>";
 }
 renderWeekDay(0);

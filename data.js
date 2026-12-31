@@ -5,8 +5,8 @@ const BUILTIN_FOODS = [
   { name: "Ground beef 93/7, cooked (Costco tube)", unit: "g", defaultQty: 180, calories: 215, protein: 28.5, carbs: 0, fat: 10.5 },
   { name: "Chicken breast, cooked", unit: "g", defaultQty: 160, calories: 165, protein: 31, carbs: 0, fat: 3.6 },
   { name: "White rice, cooked", unit: "g", defaultQty: 200, calories: 130, protein: 2.7, carbs: 28.2, fat: 0.3 },
-  { name: "Kirkland Organic Greek Yogurt, plain nonfat", unit: "g", defaultQty: 300, calories: 59, protein: 10.6, carbs: 4.1, fat: 0 },
-  { name: "Kirkland Organic Blueberries, frozen", unit: "g", defaultQty: 150, calories: 50, protein: 0.7, carbs: 12.1, fat: 0.7 },
+  { name: "Kirkland Organic Greek Yogurt, plain nonfat", unit: "g", defaultQty: 170, calories: 59, protein: 10.6, carbs: 4.1, fat: 0 },
+  { name: "Kirkland Organic Blueberries, frozen", unit: "g", defaultQty: 100, calories: 50, protein: 0.7, carbs: 12.1, fat: 0.7 },
   { name: "Nature's Path Pumpkin Seed + Flax Granola", unit: "g", defaultQty: 40, calories: 473, protein: 10.9, carbs: 67.3, fat: 18.2 },
   { name: "Frozen mixed vegetables", unit: "g", defaultQty: 150, calories: 35, protein: 1.8, carbs: 6.5, fat: 0.2 },
   { name: "Sauce, any (30 g = 2 tbsp)", unit: "g", defaultQty: 30, calories: 200, protein: 2, carbs: 10, fat: 17 },
@@ -31,8 +31,8 @@ const PLAN_MEALS = [
   {
     key: "meal1", label: "Log Meal 1 · Yogurt bowl + eggs", meal: "breakfast",
     items: [
-      { food: "Kirkland Organic Greek Yogurt, plain nonfat", qty: 300 },
-      { food: "Kirkland Organic Blueberries, frozen", qty: 150 },
+      { food: "Kirkland Organic Greek Yogurt, plain nonfat", qty: 170 },
+      { food: "Kirkland Organic Blueberries, frozen", qty: 100 },
       { food: "Nature's Path Pumpkin Seed + Flax Granola", qty: 40 },
       { food: "Kirkland Eggs, large", qty: 2 }
     ]
@@ -65,7 +65,7 @@ const PLAN_MEALS = [
     key: "snack", label: "Log the snack", meal: "snacks",
     items: [
       { food: "Kirkland Organic Greek Yogurt, plain nonfat", qty: 200 },
-      { food: "Nature's Path Pumpkin Seed + Flax Granola", qty: 60 },
+      { food: "Nature's Path Pumpkin Seed + Flax Granola", qty: 80 },
       { food: "Kirkland Organic Blueberries, frozen", qty: 100 }
     ]
   }
@@ -85,11 +85,11 @@ const SHOPPING_ITEMS = [
   { item: "Frozen ground beef 93/7, Costco 1 lb tubes", qty: "4 tubes · 4 lb" },
   { item: "Frozen chicken breast", qty: "~2 kg · 4.4 lb" },
   { item: "Eggs", qty: "2 dozen · 24" },
-  { item: "Greek yogurt, plain 0–2%", qty: "3.4 kg · 7.5 lb" },
+  { item: "Greek yogurt, plain 0–2%", qty: "2.6 kg · 5.7 lb" },
   { item: "Dry rice (white or jasmine)", qty: "1 kg · 2.2 lb" },
-  { item: "Frozen berries", qty: "1.7 kg · 3.7 lb" },
+  { item: "Frozen berries", qty: "1.4 kg · 3.1 lb" },
   { item: "Frozen vegetables (any mix)", qty: "~2 kg · 4.4 lb" },
-  { item: "Granola", qty: "1 bag · ~720 g" },
+  { item: "Granola", qty: "1 large bag · ~840 g" },
   { item: "Protein shakes, 30 g each", qty: "7 bottles" },
   { item: "Tortillas (optional)", qty: "1 pack" },
   { item: "Seasoning packets: taco + chili", qty: "2–3 packs" }
