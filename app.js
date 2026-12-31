@@ -133,7 +133,7 @@ function renderWeekDay(i) {
     "<li><span>Meal 2 (~57 g): Cooked ground beef 93/7 (Costco tube) 180 g, cooked rice 200 g, frozen vegetables 150 g, " + sauceLower + " sauce 30 g</span></li>" +
     "<li><span>Meal 3 (~59 g): Cooked chicken breast 160 g, cooked rice 200 g, frozen vegetables 150 g, sauce 30 g</span></li>" +
     "<li><span>Shake (30 g): Any time.</span></li>" +
-    "<li><span>Snack (~31 g): Kirkland Organic Greek Yogurt, plain nonfat 200 g, Nature's Path Pumpkin Seed + Flax Granola 80 g, Kirkland Organic Blueberries, frozen 100 g. Day total ~2,570 cal, ~214 g protein.</span></li>" +
+    "<li><span>Snack (~24 g): Kirkland Organic Greek Yogurt, plain nonfat 100 g, Nature's Path Pumpkin Seed + Flax Granola 60 g, Kirkland Organic Blueberries, frozen 100 g, Peanut butter 24 g. Day total ~2,560 cal, ~207 g protein.</span></li>" +
     "</ul>";
 }
 renderWeekDay(0);

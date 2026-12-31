@@ -3,7 +3,7 @@
 // API calls go to another origin and are never intercepted or cached,
 // so the diary always loads fresh from the server.
 
-const CACHE = "foodlog-shell-v2";
+const CACHE = "foodlog-shell-v3";
 const SHELL = [
   "./",
   "./index.html",

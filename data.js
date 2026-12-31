@@ -64,9 +64,10 @@ const PLAN_MEALS = [
   {
     key: "snack", label: "Log the snack", meal: "snacks",
     items: [
-      { food: "Kirkland Organic Greek Yogurt, plain nonfat", qty: 200 },
-      { food: "Nature's Path Pumpkin Seed + Flax Granola", qty: 80 },
-      { food: "Kirkland Organic Blueberries, frozen", qty: 100 }
+      { food: "Kirkland Organic Greek Yogurt, plain nonfat", qty: 100 },
+      { food: "Nature's Path Pumpkin Seed + Flax Granola", qty: 60 },
+      { food: "Kirkland Organic Blueberries, frozen", qty: 100 },
+      { food: "Peanut butter", qty: 24 }
     ]
   }
 ];
@@ -85,11 +86,12 @@ const SHOPPING_ITEMS = [
   { item: "Frozen ground beef 93/7, Costco 1 lb tubes", qty: "4 tubes · 4 lb" },
   { item: "Frozen chicken breast", qty: "~2 kg · 4.4 lb" },
   { item: "Eggs", qty: "2 dozen · 24" },
-  { item: "Greek yogurt, plain 0–2%", qty: "2.6 kg · 5.7 lb" },
+  { item: "Greek yogurt, plain 0–2%", qty: "1.9 kg · 4.2 lb" },
   { item: "Dry rice (white or jasmine)", qty: "1 kg · 2.2 lb" },
   { item: "Frozen berries", qty: "1.4 kg · 3.1 lb" },
   { item: "Frozen vegetables (any mix)", qty: "~2 kg · 4.4 lb" },
-  { item: "Granola", qty: "1 large bag · ~840 g" },
+  { item: "Granola", qty: "1 bag · ~700 g" },
+  { item: "Peanut butter", qty: "1 jar · ~170 g a week" },
   { item: "Protein shakes, 30 g each", qty: "7 bottles" },
   { item: "Tortillas (optional)", qty: "1 pack" },
   { item: "Seasoning packets: taco + chili", qty: "2–3 packs" }
