@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lazy Meal Prep and Food Log</title>
+<meta name="description" content="The lazy meal prep plan and daily food log.">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#177245">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Food Log">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="app-header">
+  <h1>Lazy Meal Prep</h1>
+  <nav class="tabs" role="tablist">
+    <button class="tab active" id="tab-btn-plan" data-tab="plan">Meal Plan</button>
+    <button class="tab" id="tab-btn-log" data-tab="log">Food Log</button>
+  </nav>
+</header>
+
+<main>
+  <!-- ============ MEAL PLAN TAB ============ -->
+  <div id="tab-plan" class="tab-panel">
+    <nav class="section-nav" id="plan-nav">
+      <button class="chip active" data-section="meals">Meals</button>
+      <button class="chip" data-section="week">Your week</button>
+      <button class="chip" data-section="prep">Prep</button>
+      <button class="chip" data-section="sauces">Sauces</button>
+      <button class="chip" data-section="shopping">Shopping</button>
+      <button class="chip" data-section="rules">Rules</button>
+    </nav>
+
+    <!-- MEALS -->
+    <section class="plan-section" id="section-meals">
+      <p class="lead">Cook twice a week. Eat the same three meals and a snack every day. Land about 2,600 calories and 225 g of protein without chopping, marinating, or thinking.</p>
+      <p class="muted">Air fryer, one pot, one pan. That is the whole system. Built for 190 lb and the Armor Building Formula goal: get more solid. Protein and vegetables at every meal, water all day, sleep. Nothing fancy survives contact with a lazy week, so nothing fancy is in here.</p>
+      <div class="stat-strip">
+        <div class="stat"><strong>~225 g</strong><span>Protein per day</span></div>
+        <div class="stat"><strong>2x / week</strong><span>Prep sessions</span></div>
+        <div class="stat"><strong>~45 min</strong><span>Per prep, mostly hands-off</span></div>
+        <div class="stat"><strong>3 + shake + snack</strong><span>Meals per day, every day</span></div>
+      </div>
+      <div class="rule-box">
+        <strong>Hard rule, no exceptions in this plan:</strong> chicken breast only, ground beef only as the frozen Costco 1 lb tubes (93/7), and both meats start frozen. No thawing ahead, no fresh meat to plan around. If it is not on the shopping list, it is not in the plan.
+      </div>
+
+      <h2>The 3 meals + the snack</h2>
+      <p class="muted">Same weights every day. Weigh the cooked meat and rice once or twice until your eye learns the portion, then just fill the same containers to the same line.</p>
+
+      <article class="card meal-card">
+        <div class="meal-tag">Meal 1 · No cooking · 2 minutes</div>
+        <div class="meal-head"><h3>Yogurt bowl + eggs</h3><span class="badge">~49 g protein</span></div>
+        <ul class="items">
+          <li><span>Kirkland Organic Greek Yogurt, plain nonfat</span><span class="amt">300 g <small>10.6 oz · ~1¼ cups</small></span></li>
+          <li><span>Kirkland Organic Blueberries, frozen</span><span class="amt">150 g <small>5.3 oz · ~1 cup</small></span></li>
+          <li><span>Nature's Path Pumpkin Seed + Flax Granola</span><span class="amt">40 g <small>1.4 oz · small handful</small></span></li>
+          <li><span>Kirkland Eggs, large</span><span class="amt">2 eggs <small>~100 g / 3.5 oz</small></span></li>
+        </ul>
+        <p class="make">Yogurt in a bowl, frozen blueberries on top (they thaw in 5 minutes and make their own sauce), granola over that. Peel the 2 eggs, salt them, eat on the side. No stove, no blender, one bowl.</p>
+      </article>
+
+      <article class="card meal-card">
+        <div class="meal-tag">Meal 2 · Reheat only · 3 minutes</div>
+        <div class="meal-head"><h3>Beef + rice bowl</h3><span class="badge">~57 g protein</span></div>
+        <ul class="items">
+          <li><span>Ground beef 93/7, Costco tube, cooked weight</span><span class="amt">180 g <small>6.3 oz</small></span></li>
+          <li><span>Rice, cooked weight</span><span class="amt">200 g <small>7.1 oz · ~1¼ cups</small></span></li>
+          <li><span>Frozen vegetables</span><span class="amt">150 g <small>5.3 oz · ~1 cup</small></span></li>
+          <li><span>Sauce of the day (see sauces)</span><span class="amt">30 g <small>1.1 oz · ~2 tbsp</small></span></li>
+        </ul>
+        <p class="make">Everything is already in the container from prep day. Microwave 2½ to 3 minutes, stir, sauce on top. The beef was cooked from frozen on prep day: 2 tubes (2 lb frozen) give you about 700 g cooked, so 3 full portions plus a spare.</p>
+        <p class="make"><strong>Tortilla swap:</strong> skip half the rice and load the beef into 2 warm tortillas instead. Same beef weight, same protein.</p>
+      </article>
+
+      <article class="card meal-card">
+        <div class="meal-tag">Meal 3 · Reheat only · 3 minutes</div>
+        <div class="meal-head"><h3>Chicken + rice bowl</h3><span class="badge">~59 g protein</span></div>
+        <ul class="items">
+          <li><span>Chicken breast, cooked weight</span><span class="amt">160 g <small>5.6 oz</small></span></li>
+          <li><span>Rice, cooked weight</span><span class="amt">200 g <small>7.1 oz · ~1¼ cups</small></span></li>
+          <li><span>Frozen vegetables</span><span class="amt">150 g <small>5.3 oz · ~1 cup</small></span></li>
+          <li><span>Sauce of the day (see sauces)</span><span class="amt">30 g <small>1.1 oz · ~2 tbsp</small></span></li>
+        </ul>
+        <p class="make">Same container routine as Meal 2. The chicken was cooked from frozen on prep day: about 230 g frozen (8.1 oz) gives you this 160 g cooked portion. Sauce goes on after reheating so it never tastes like leftovers.</p>
+      </article>
+
+      <article class="card meal-card">
+        <div class="meal-tag">Snack · No cooking · 2 minutes</div>
+        <div class="meal-head"><h3>Yogurt bowl, again</h3><span class="badge">~28 g protein</span></div>
+        <ul class="items">
+          <li><span>Kirkland Organic Greek Yogurt, plain nonfat</span><span class="amt">200 g <small>7.1 oz · ~¾ cup</small></span></li>
+          <li><span>Nature's Path Pumpkin Seed + Flax Granola</span><span class="amt">60 g <small>2.1 oz · big handful</small></span></li>
+          <li><span>Kirkland Organic Blueberries, frozen</span><span class="amt">100 g <small>3.5 oz · ~⅔ cup</small></span></li>
+        </ul>
+        <p class="make">A second, smaller yogurt bowl that closes the gap to the 2,600 calorie target: about 452 calories on its own. Same three foods as Meal 1, nothing new to buy or prep. Eat it whenever it fits: afternoon, post-workout, or before bed.</p>
+      </article>
+
+      <div class="stat-strip protein-strip">
+        <div class="stat"><strong>49 g</strong><span>Meal 1</span></div>
+        <div class="stat"><strong>57 g</strong><span>Meal 2 · Beef</span></div>
+        <div class="stat"><strong>59 g</strong><span>Meal 3 · Chicken</span></div>
+        <div class="stat"><strong>30 g</strong><span>Protein shake</span></div>
+        <div class="stat"><strong>28 g</strong><span>Snack</span></div>
+        <div class="stat"><strong>~225 g</strong><span>Full day</span></div>
+      </div>
+
+      <p class="muted">The shake is your floater: drink it post-workout, between meals, or before bed, whenever is easiest. Even on a day you skip it, the three meals plus the snack land at about 195 g. With it, the full day is roughly 225 g of protein and about 2,600 calories, comfortably past the 190 g target at 190 lb. The leaner 93/7 beef also drops a little fat versus the old 90/10 at the same portion, which is free progress.</p>
+    </section>
+
+    <!-- YOUR WEEK -->
+    <section class="plan-section hidden" id="section-week">
+      <h2>Your week</h2>
+      <p class="muted">Every day is identical on paper. The only thing that changes is the sauce, and that one change does all the anti-boredom work. Pick a day:</p>
+      <div class="day-buttons" id="week-days"></div>
+      <article class="card" id="week-card"></article>
+    </section>
+
+    <!-- PREP -->
+    <section class="plan-section hidden" id="section-prep">
+      <h2>The 2 preps</h2>
+      <p class="muted">Prep 1 on Sunday covers Monday to Wednesday. Prep 2 on Wednesday evening covers Thursday to Sunday. Both sessions are identical, about 45 to 50 minutes, and most of it is waiting on appliances. Both meats go in frozen: the chicken breasts, and the beef straight out of the Costco tubes.</p>
+
+      <h3>Frozen chicken breast: pick your method</h3>
+      <p>Your chicken starts frozen solid. Do not thaw it, do not plan around it. Both methods cook it straight from frozen, and both use the same math: about 230 g frozen (8.1 oz) → about 160 g cooked (5.6 oz) per portion. Season after cooking if the seasoning slides off the frozen surface, or season, cook 10 minutes, then season again. Internal temp 165°F / 74°C at the thickest part.</p>
+      <div class="toggle-row">
+        <button class="chip active" id="chicken-pot-btn">Pot · Simmer from frozen</button>
+        <button class="chip" id="chicken-air-btn">Air fryer · From frozen</button>
+      </div>
+      <article class="card" id="chicken-pot">
+        <p><strong>Pot method (most hands-off).</strong> Frozen breasts in the pot, cover with water or stock, add salt and a spoon of garlic powder. Bring to a boil, drop to a gentle simmer, lid on, 25 to 30 minutes depending on thickness. Pull, rest 5 minutes, slice or shred. Bonus: it cannot dry out, and shredding it with two forks takes 2 minutes and makes reheats taste better.</p>
+      </article>
+      <article class="card hidden" id="chicken-air">
+        <p><strong>Air fryer method (best edges).</strong> Light oil spray and seasoning on the frozen breasts. Air fry at 360–380°F for 25 to 30 minutes, flipping halfway. Rest 5 minutes before slicing so the juices stay in. If one breast is much thicker than the others, give it 3 to 4 extra minutes and check the temp.</p>
+      </article>
+
+      <h3>Frozen ground beef tubes: cook from frozen in the pan</h3>
+      <p>Your beef is the Costco frozen 1 lb tubes, 93/7. Same rule as the chicken: do not thaw it first. Each prep uses 2 tubes = 2 lb frozen (907 g) → about 700 g cooked, which boxes up as 3 portions of 180 g plus a spare portion.</p>
+      <article class="card">
+        <p><strong>Pan method (the only method).</strong> Cut the plastic off 2 frozen tubes and drop both solid blocks into a big pan with a splash of water. Lid on, medium-low heat. Every 3 to 4 minutes, flip the blocks and scrape off the softened outer layer with a stiff spatula or spoon until everything has broken down into crumbles, about 18 to 20 minutes total. Then turn the heat to medium-high, add the seasoning packet (taco or chili) or salt, pepper and garlic powder, and cook until no pink remains, about 5 more minutes. Drain the liquid, check the thickest crumbles hit 160°F / 71°C, and box it up. Because it is 93/7 there is noticeably less fat to drain than 90/10, and the cooked yield holds up better.</p>
+        <p class="muted">Easier-crumble alternative: if you happen to remember, drop the sealed tubes in a bowl of cold water 45 to 60 minutes before prep and they will break up in the pan in about 10 minutes instead. Nice when it happens, never required.</p>
+      </article>
+
+      <h3>Prep 1 · Sunday · ~45 min</h3>
+      <p class="muted">Covers Mon to Wed · Frozen ground beef 93/7 tubes: 2 × 1 lb (907 g total) · Frozen chicken breast: 1 kg (2.2 lb) · Dry rice: 500 g (17.6 oz) · Eggs: 8–10</p>
+      <ol class="steps">
+        <li><span class="time">0:00</span><div><strong>Rice on first.</strong><p>500 g dry rice + water in the pot or rice cooker. It runs itself for the whole session. Yields about 1,400–1,500 g cooked, which is 7 portions of 200 g.</p></div></li>
+        <li><span class="time">0:03</span><div><strong>Chicken on second.</strong><p>Frozen breasts into the pot to simmer or the air fryer, using the method above. Set a timer and walk away. Yields about 700 g cooked, which is 4 portions of 160 g. One spare portion is your buffer.</p></div></li>
+        <li><span class="time">0:05</span><div><strong>Beef tubes in the pan, still frozen.</strong><p>Plastic off both 1 lb tubes, blocks into a big pan with a splash of water, lid on, medium-low. Flip and scrape the softened layers off every 3 to 4 minutes while the eggs and chicken do their thing. By about 0:25 it is all crumbles. This runs in the background, it is not extra work.</p></div></li>
+        <li><span class="time">0:08</span><div><strong>Eggs in water.</strong><p>8–10 eggs in a small pot, cover with water, bring to a boil, kill the heat, lid on for 11 minutes. Cold water over them, done. That is 2 per breakfast for 3 days, plus spares for a snack.</p></div></li>
+        <li><span class="time">0:25</span><div><strong>Season and finish the beef.</strong><p>Heat up to medium-high, one seasoning packet (taco or chili) or salt, pepper, garlic powder, cook until no pink remains and it hits 160°F / 71°C. Drain the liquid. Yields about 700 g cooked, which is 3 portions of 180 g plus a spare portion.</p></div></li>
+        <li><span class="time">0:35</span><div><strong>Box it up.</strong><p>Into containers: beef 180 g + rice 200 g in 3 boxes; chicken 160 g + rice 200 g in 3 boxes. Frozen vegetables go in at eating time, not now, so they never go soggy. Label or stack beef on one shelf side, chicken on the other. Future you is lazy too.</p></div></li>
+        <li><span class="time">0:45</span><div><strong>Peel nothing yet.</strong><p>Eggs go in the fridge in the shell, they peel easier after a day. Wash the pan and the pot. Session over.</p></div></li>
+      </ol>
+      <p class="caption">Eggs are a prep-day job, never a morning job. Boil 8–10 at once, eat 2 a day.</p>
+
+      <h3>Prep 2 · Wednesday evening · ~45 min</h3>
+      <p class="muted">Covers Thu to Sun · Same shopping: 2 beef tubes, 1 kg chicken, 500 g rice, 8–10 eggs</p>
+      <div class="prep2-grid">
+        <article class="card"><h4>Same</h4><p>Run the exact same session. Same order: rice, chicken from frozen, eggs, beef tubes from frozen, box it up. No new decisions, that is the point.</p></article>
+        <article class="card"><h4>Swap</h4><p>Change one seasoning. If Prep 1 beef was taco, make this batch chili-style: chili packet, or cumin, paprika, and garlic. Same beef, different week-half.</p></article>
+        <article class="card"><h4>Freeze</h4><p>Freeze Sunday's boxes. This prep covers 4 days, and cooked meat is best within 3 to 4 days in the fridge. Put Sunday's 2 boxes in the freezer on Wednesday night and move them to the fridge Saturday night to thaw.</p></article>
+        <article class="card"><h4>Check</h4><p>Two-minute stock check while things cook: yogurt, berries, sauces, shakes. Anything low goes on the shopping list so Sunday's shop covers it.</p></article>
+      </div>
+      <p class="muted">Optional one-pot swap: on a Prep 2, brown the 2 frozen tubes in a pot instead of the pan using the same flip-and-scrape method, then dump in a chili packet, a can of beans, and a can of crushed tomatoes. Same 180 g beef portion per box, zero extra effort, eats like a different meal.</p>
+      <p class="caption">The finished fridge: beef boxes, chicken boxes, eggs, yogurt, berries. Grab and reheat all week.</p>
+    </section>
+
+    <!-- SAUCES -->
+    <section class="plan-section hidden" id="section-sauces">
+      <h2>Sauces do the variety</h2>
+      <p class="muted">Every bowl gets exactly 30 g (about 2 tablespoons) after reheating. Same food, seven different flavors, zero cooking. Greek yogurt is the base for half of them, which quietly adds protein too.</p>
+      <div id="sauce-list"></div>
+    </section>
+
+    <!-- SHOPPING -->
+    <section class="plan-section hidden" id="section-shopping">
+      <h2>Weekly shopping list</h2>
+      <p class="muted">One shop a week. This is the entire list, every week, until you are sick of gaining and want to change the plan on purpose.</p>
+      <article class="card">
+        <ul class="items" id="shopping-list"></ul>
+      </article>
+      <p><strong>Sauce shelf (buy once, lasts weeks):</strong> salsa, hot sauce, ranch seasoning, BBQ sauce, teriyaki sauce, mayonnaise, ketchup, mustard, sriracha, soy sauce. Plus salt, pepper, and garlic powder. When one runs out, it goes on next week's list, nothing else changes.</p>
+      <button class="btn primary" id="copy-shopping">Copy shopping list</button>
+    </section>
+
+    <!-- RULES -->
+    <section class="plan-section hidden" id="section-rules">
+      <h2>Storage &amp; the only rules</h2>
+      <article class="card rule"><h4>1. Fridge life: 3–4 days</h4><p>That is exactly why there are two preps. Never eat a box on day 5. Sunday's boxes from Prep 2 get frozen and thawed overnight, as noted in the prep steps.</p></article>
+      <article class="card rule"><h4>2. Vegetables go in fresh</h4><p>Microwave the frozen vegetables in the box with the meat and rice, 150 g per meal, straight from the freezer at eating time. They steam in the same 3 minutes and never turn to mush in storage.</p></article>
+      <article class="card rule"><h4>3. Reheat once, sauce after</h4><p>Microwave the box 2½ to 3 minutes, stir halfway if you can be bothered, then add the 30 g of sauce cold on top. Sauce after reheating is the difference between meal prep and leftovers.</p></article>
+      <article class="card rule"><h4>4. Missed a meal? Drink the shake</h4><p>The 30 g shake plus any one meal you did eat keeps the day respectable. Do not double up the next meal, do not restart Monday. Just eat the next box.</p></article>
+      <article class="card rule"><h4>5. The only adjustment knob</h4><p>Weigh yourself twice a week. If the scale has not moved up at all after 2 weeks, add a second shake before bed. If you are gaining faster than you want, drop the granola to 20 g. Change nothing else for at least 2 weeks at a time.</p></article>
+      <article class="card rule"><h4>6. Water and sleep are part of it</h4><p>Dan John's formula for this program is lift, eat protein, rest. Drink water through the day and protect 8 hours of sleep. The prep above handles the protein part on autopilot.</p></article>
+      <p class="muted small">Portions use cooked weights for meat and rice, the way you actually box them up. Protein figures are standard label values for 93/7 ground beef, chicken breast, plain Greek yogurt, eggs, and a 30 g shake, rounded to the nearest gram. Check your beef reaches 160°F / 71°C and your chicken reaches 165°F / 74°C.</p>
+    </section>
+  </div>
+
+  <!-- ============ FOOD LOG TAB ============ -->
+  <div id="tab-log" class="tab-panel hidden">
+    <div id="setup-banner" class="banner hidden">
+      <strong>Not connected yet.</strong> Open your one-tap setup link once and this app connects itself. You can also paste the API address and token under Connection settings at the bottom of this tab.
+    </div>
+    <div id="error-banner" class="banner error hidden"></div>
+
+    <div class="date-nav">
+      <button class="btn nav-btn" id="prev-day" aria-label="Previous day">‹</button>
+      <div class="date-label">
+        <div id="date-title">Today</div>
+        <button class="link-btn" id="go-today">Jump to today</button>
+      </div>
+      <button class="btn nav-btn" id="next-day" aria-label="Next day">›</button>
+    </div>
+
+    <div class="week-strip" id="week-strip"></div>
+
+    <article class="card summary-card">
+      <div class="remaining"><span id="remaining-num">0</span><span class="remaining-label">calories left</span></div>
+      <div class="eaten-line"><span id="eaten-num">0</span> eaten of <span id="goal-num">2,600</span> goal</div>
+      <div class="macros">
+        <div class="macro"><div class="macro-head"><span>Protein</span><span id="protein-txt">0 / 190 g</span></div><div class="bar"><div class="fill protein" id="protein-bar"></div></div></div>
+        <div class="macro"><div class="macro-head"><span>Carbs</span><span id="carbs-txt">0 / 280 g</span></div><div class="bar"><div class="fill carbs" id="carbs-bar"></div></div></div>
+        <div class="macro"><div class="macro-head"><span>Fat</span><span id="fat-txt">0 / 80 g</span></div><div class="bar"><div class="fill fat" id="fat-bar"></div></div></div>
+      </div>
+      <button class="link-btn" id="edit-goals-btn">Edit goals</button>
+      <form id="goals-form" class="goals-form hidden">
+        <label>Calories <input type="number" id="goal-calories" inputmode="numeric" min="0"></label>
+        <label>Protein g <input type="number" id="goal-protein" inputmode="numeric" min="0"></label>
+        <label>Carbs g <input type="number" id="goal-carbs" inputmode="numeric" min="0"></label>
+        <label>Fat g <input type="number" id="goal-fat" inputmode="numeric" min="0"></label>
+        <button type="submit" class="btn primary">Save goals</button>
+      </form>
+    </article>
+
+    <div class="onetap">
+      <h3>One-tap plan logging</h3>
+      <div class="onetap-grid" id="onetap-grid"></div>
+      <button class="btn fullday" id="log-full-day">Log the full plan day</button>
+    </div>
+
+    <div id="meal-sections"></div>
+
+    <button class="btn danger" id="clear-day">Clear this day</button>
+
+    <details class="card settings">
+      <summary>Connection settings</summary>
+      <p class="muted small">The setup link fills these in automatically. Change them only if the server address or token changes.</p>
+      <label class="field">API address <input type="url" id="cfg-api" placeholder="https://example.com"></label>
+      <label class="field">Token <input type="text" id="cfg-token" autocomplete="off"></label>
+      <button class="btn primary" id="cfg-save">Save connection</button>
+      <span id="cfg-status" class="muted small"></span>
+    </details>
+  </div>
+</main>
+
+<!-- ============ FOOD PICKER ============ -->
+<div id="picker" class="modal hidden" role="dialog" aria-modal="true">
+  <div class="modal-sheet">
+    <div class="modal-head">
+      <h3>Add food</h3>
+      <button class="btn nav-btn" id="picker-close" aria-label="Close">×</button>
+    </div>
+    <div class="meal-chips" id="picker-meals">
+      <button class="chip" data-meal="breakfast">Breakfast</button>
+      <button class="chip" data-meal="lunch">Lunch</button>
+      <button class="chip" data-meal="dinner">Dinner</button>
+      <button class="chip" data-meal="snacks">Snacks</button>
+    </div>
+    <div class="picker-tabs">
+      <button class="chip active" data-ptab="search">Search</button>
+      <button class="chip" data-ptab="frequent">Frequent</button>
+      <button class="chip" data-ptab="barcode">Barcode</button>
+    </div>
+
+    <div id="ptab-search" class="ptab">
+      <input type="search" id="food-search" placeholder="Search foods, or type at least 3 letters for online results" autocomplete="off">
+      <div id="search-results" class="result-list"></div>
+      <div id="online-status" class="muted small"></div>
+      <details class="custom-box">
+        <summary>My custom foods</summary>
+        <div id="custom-list"></div>
+        <form id="custom-form">
+          <h4>Add a custom food</h4>
+          <label class="field">Name <input type="text" id="cf-name" required></label>
+          <div class="row2">
+            <label class="field">Unit <select id="cf-unit"><option value="g">per 100 g</option><option value="egg">per egg</option><option value="bottle">per bottle</option><option value="piece">per piece</option><option value="serving">per serving</option></select></label>
+            <label class="field">Default amount <input type="number" id="cf-qty" value="100" min="0" step="any" required></label>
+          </div>
+          <div class="row2">
+            <label class="field">Calories <input type="number" id="cf-cal" value="0" min="0" step="any" required></label>
+            <label class="field">Protein g <input type="number" id="cf-p" value="0" min="0" step="any" required></label>
+          </div>
+          <div class="row2">
+            <label class="field">Carbs g <input type="number" id="cf-c" value="0" min="0" step="any" required></label>
+            <label class="field">Fat g <input type="number" id="cf-f" value="0" min="0" step="any" required></label>
+          </div>
+          <button type="submit" class="btn primary">Save custom food</button>
+        </form>
+      </details>
+    </div>
+
+    <div id="ptab-frequent" class="ptab hidden">
+      <div id="frequent-list" class="result-list"></div>
+    </div>
+
+    <div id="ptab-barcode" class="ptab hidden">
+      <div class="row2">
+        <input type="text" id="barcode-input" inputmode="numeric" placeholder="Type the barcode number">
+        <button class="btn primary" id="barcode-lookup">Look up</button>
+      </div>
+      <div id="barcode-status" class="muted small"></div>
+      <div id="barcode-result" class="result-list"></div>
+    </div>
+
+    <div id="editor" class="editor hidden">
+      <h4 id="editor-name"></h4>
+      <div class="row2">
+        <label class="field">Amount <input type="number" id="editor-qty" min="0" step="any"></label>
+        <div class="field"><span>Unit</span><div id="editor-unit" class="unit-label"></div></div>
+      </div>
+      <div class="editor-nutrition" id="editor-nutrition"></div>
+      <button class="btn primary big" id="editor-add">Add to diary</button>
+    </div>
+  </div>
+</div>
+
+<div id="toast" class="toast hidden"></div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script>
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register("sw.js").catch(function () {});
+    });
+  }
+</script>
+</body>
+</html>
